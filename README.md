@@ -138,8 +138,8 @@ whoami:
   monitoring on EKS.
 - 🏗️ [three-tier-architecture-demo](https://github.com/Mojojo4Ever/three-tier-architecture-demo): a
   microservices app with 12 services on AWS EKS.
-- 🗺️ [DevOps-Roadmap](https://github.com/Mojojo4Ever/DevOps-Roadmap): the DevOps roadmap, with an added
-  DevSecOps and security track.
+- 🗺️ [DevOps-Roadmap](https://github.com/Mojojo4Ever/DevOps-Roadmap): the DevOps roadmap I follow, where I'm
+  adding a DevSecOps and security track.
 - 📥 [ripme4](https://github.com/Mojojo4Ever/ripme4/tree/reddit-comment-media): my fork of RipMe, adding Reddit
   comment-link downloading at original resolution.
 
