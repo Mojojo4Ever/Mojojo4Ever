@@ -88,7 +88,7 @@ These repositories are private, so there are no links. Ask me if you'd like a wa
 
 ## GitHub stats
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=Mojojo4Ever&show_icons=true&hide_border=true&count_private=true)
+![GitHub contribution streak](https://streak-stats.demolab.com?user=Mojojo4Ever&hide_border=true)
 
 ## Contact
 
